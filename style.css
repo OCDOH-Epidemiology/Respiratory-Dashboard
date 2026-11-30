@@ -271,8 +271,11 @@ h1, h2, h3, h4 {
     transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
 }
 
-.resource-link lord-icon {
+.resource-link lord-icon,
+.resource-link .resource-icon {
     flex-shrink: 0;
+    width: 28px;
+    height: 28px;
 }
 
 .resource-link:hover {
@@ -296,6 +299,40 @@ h1, h2, h3, h4 {
 
 .resource-rsv {
     border-bottom: 3px solid #2f8fad;
+}
+
+.page-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+    max-width: 42rem;
+    margin: 0.85rem auto 0;
+}
+
+.page-nav .resource-row {
+    max-width: none;
+    margin: 0;
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+}
+
+.covid-page .resource-link {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.resource-link.resource-home,
+.covid-page .resource-link.resource-home {
+    background: var(--oc-navy);
+    border-color: var(--oc-navy);
+    color: #fff;
+}
+
+.resource-link.resource-home:hover,
+.covid-page .resource-link.resource-home:hover {
+    background: var(--oc-navy-soft);
+    border-color: var(--oc-navy-soft);
+    color: #fff;
 }
 
 /* Flat panels */
@@ -1074,7 +1111,8 @@ html.js .reveal.reveal-in {
 }
 
 @media (max-width: 575.98px) {
-    .resource-row {
+    .resource-row,
+    .page-nav .resource-row {
         grid-template-columns: 1fr;
     }
 

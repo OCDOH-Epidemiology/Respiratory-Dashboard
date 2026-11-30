@@ -10,7 +10,7 @@
 //   trend:  1 = Decreasing,  2 = Staying the Same,  3 = Increasing
 // These override values from data/weekly.json.
 // =============================================================================
-const LAST_UPDATED = "November 20, 2026";
+const LAST_UPDATED = "November 30, 2026";
 
 const ACTIVITY = {
   level: 2,
@@ -151,6 +151,13 @@ const HOSP_SERIES = [
   { key: "flu", label: "Influenza" },
   { key: "rsv", label: "RSV" },
 ];
+
+function hospSeries() {
+  const focus = focusPathogen();
+  if (!focus) return HOSP_SERIES;
+  const series = HOSP_SERIES.filter((spec) => spec.key === focus);
+  return series.length ? series : HOSP_SERIES;
+}
 let vaxDonutChart = null;
 let vaxBarChart = null;
 let vaxPathogen = "covid"; // "covid" | "flu"
@@ -1411,7 +1418,7 @@ function chartForBrush(brushKey) {
 }
 
 function hospChartList() {
-  return HOSP_SERIES.map((spec) => hospCharts[spec.key]).filter(Boolean);
+  return hospSeries().map((spec) => hospCharts[spec.key]).filter(Boolean);
 }
 
 function refreshOneTrendChart(brushKey, domainWeeks, { animate = true } = {}) {
@@ -1419,7 +1426,7 @@ function refreshOneTrendChart(brushKey, domainWeeks, { animate = true } = {}) {
     const visible = sliceByBrush(domainWeeks, "hosp");
     renderHospSummary(visible);
     renderHospTable(visible, hospHasValues(domainWeeks));
-    for (const spec of HOSP_SERIES) {
+    for (const spec of hospSeries()) {
       applyTrendBrushWindow(hospCharts[spec.key], "hosp", domainWeeks, [spec.key], { animate });
     }
     syncBrushUI("hosp", domainWeeks);
@@ -1489,7 +1496,7 @@ function prepareHospBrush(reset) {
 
 function hospHasValues(rows) {
   return rows.some((row) =>
-    HOSP_SERIES.some((spec) => row[spec.key] !== null && row[spec.key] !== undefined)
+    hospSeries().some((spec) => row[spec.key] !== null && row[spec.key] !== undefined)
   );
 }
 
@@ -1535,8 +1542,8 @@ function renderHospSummary(rows) {
     return;
   }
   const latest = rows[rows.length - 1];
-  const latestCounts = HOSP_SERIES.map((spec) => `${spec.label} ${hospCountText(latest[spec.key])}`).join(", ");
-  const peaks = HOSP_SERIES.map((spec) => {
+  const latestCounts = hospSeries().map((spec) => `${spec.label} ${hospCountText(latest[spec.key])}`).join(", ");
+  const peaks = hospSeries().map((spec) => {
     const peak = hospPeak(rows, spec.key);
     return peak ? `${spec.label} ${hospCountText(peak.value)} (${peak.label})` : null;
   }).filter(Boolean);
@@ -1560,7 +1567,7 @@ function renderHospTable(rows, visible) {
   }
   const dateHeader = hospRangeMode === "season" ? "Date updated" : "Date";
   if (head) {
-    const cols = HOSP_SERIES.map((spec) => `<th scope="col">${escapeHtml(spec.label)}</th>`).join("");
+    const cols = hospSeries().map((spec) => `<th scope="col">${escapeHtml(spec.label)}</th>`).join("");
     head.innerHTML = `<tr><th scope="col">${dateHeader}</th>${cols}</tr>`;
   }
   caption.textContent = `Weekly hospitalizations, ${hospSpanText(rows)} (${weekCountText(rows.length)}, newest first)`;
@@ -1568,7 +1575,7 @@ function renderHospTable(rows, visible) {
   for (let i = rows.length - 1; i >= 0; i -= 1) {
     const row = rows[i];
     const lead = `<th scope="row">${escapeHtml(row.dateLabel)}</th>`;
-    const cells = HOSP_SERIES.map((spec) => {
+    const cells = hospSeries().map((spec) => {
       const value = row[spec.key];
       const has = value != null && !Number.isNaN(Number(value));
       return `<td>${has ? escapeHtml(fmtTableCount(value)) : NO_DATA_CELL}</td>`;
@@ -1600,7 +1607,7 @@ function buildHospChart({ animate = true } = {}) {
   const xTitle = hospRangeMode === "season" ? "Date updated" : "Date";
   const tooltipTitle = (items) => rows[items[0]?.dataIndex]?.tooltip || "";
 
-  for (const spec of HOSP_SERIES) {
+  for (const spec of hospSeries()) {
     const canvasId = `hospChart-${spec.key}`;
     const canvas = document.getElementById(canvasId);
     if (!canvas) continue;

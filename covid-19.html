@@ -33,7 +33,7 @@
     <meta http-equiv="expires" content="0">
     <meta http-equiv="pragma" content="no-cache">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A short COVID-19 summary for Orange County residents, with links to New York State guidance on symptoms, prevention, testing, treatment, and vaccines." />
+    <meta name="description" content="COVID-19 can cause severe illness, including in children, and can lead to a hospital stay." />
     <meta name="theme-color" content="#004C7D" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
     <title>COVID-19 | Orange County Department of Health</title>
@@ -43,6 +43,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="./style.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -71,85 +72,49 @@
 
     <main id="main-content" class="container covid-page mb-4" tabindex="-1">
         <div class="dashboard-header reveal">
-            <h1 class="page-title">Coronavirus Disease 2019 (COVID-19)</h1>
+            <h1 id="page-title" class="page-title">COVID-19</h1>
+            <nav class="page-nav" aria-label="Pages">
+                <a href="./index.html" class="resource-link resource-home">
+                    <svg class="resource-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M4 19V9h4v10H4zm6 0V4h4v15h-4zm6 0v-7h4v7h-4z"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <div class="resource-row">
+                    <a href="./flu.html" class="resource-link resource-flu">
+                        <lord-icon src="https://cdn.lordicon.com/arwxzizt.json" trigger="hover"
+                                   style="width: 28px; height: 28px;" aria-hidden="true"></lord-icon>
+                        <span>Flu</span>
+                    </a>
+                    <a href="./rsv.html" class="resource-link resource-rsv">
+                        <lord-icon src="https://cdn.lordicon.com/lhrqmkda.json" trigger="hover"
+                                   style="width: 28px; height: 28px;" aria-hidden="true"></lord-icon>
+                        <span>RSV</span>
+                    </a>
+                </div>
+            </nav>
             <p class="lead-copy">
-                COVID-19 is caused by SARS-CoV-2. It spreads through droplets released when you breathe, cough, sneeze, or speak, and it can be severe.
-            </p>
-            <p class="source-note">
-                This page is a short summary. Full guidance is on the
-                <a href="https://coronavirus.health.ny.gov/home" target="_blank" rel="noopener noreferrer">New York State COVID-19 page<span class="visually-hidden"> (opens in a new tab)</span></a>.
-                <br>
-                Orange County programs are on the
-                <a href="https://www.orangecountygov.com/2341/COVID-19" target="_blank" rel="noopener noreferrer">county COVID-19 page<span class="visually-hidden"> (opens in a new tab)</span></a>.
+                COVID-19 can cause severe illness, including in children, and can lead to a hospital stay. People who are vaccinated can still get infected. Staying up to date on vaccination greatly lowers the risk of severe illness.
             </p>
         </div>
 
-        <section class="info-section reveal" aria-labelledby="guidance-heading">
-            <h2 id="guidance-heading" class="visually-hidden">COVID-19 guidance</h2>
+        <section class="info-section reveal" aria-labelledby="page-title">
             <div class="panel info-panel">
-                <h3 class="info-subhead">Symptoms</h3>
-                <p>COVID-19 often feels like a cold, the flu, or pneumonia. Common signs include the following; however, some people have no symptoms.</p>
+                <p>Symptoms can start 2 to 14 days after exposure. Common symptoms include:</p>
                 <ul class="info-columns">
-                    <li>Fever</li>
+                    <li>Fever or chills</li>
                     <li>Cough</li>
-                    <li>Shortness of breath</li>
+                    <li>Fatigue and body aches</li>
+                    <li>Headache</li>
                     <li>Sore throat</li>
-                    <li>Fatigue</li>
-                    <li>New loss of taste or smell</li>
+                    <li>Stuffy or runny nose</li>
+                    <li>Shortness of breath</li>
+                    <li>Loss of taste or smell</li>
+                    <li>Nausea, vomiting, or diarrhea</li>
                 </ul>
-                <p>
-                    <a href="https://coronavirus.health.ny.gov/prevention-symptoms" target="_blank" rel="noopener noreferrer">For more information go to Prevention Symptoms<span class="visually-hidden"> (opens in a new tab)</span></a>.
-                </p>
-                <h3 class="info-subhead">Higher risk</h3>
-                <p>
-                    Older adults (65 and older), people who are not up to date on vaccination, and people with certain medical conditions, such as chronic lung disease, heart disease, or a weakened immune system, are more likely to get very sick.
-                    Antiviral treatment should start within days of the first symptoms.
-                    <br>
-                    <a href="https://www.health.ny.gov/diseases/communicable/covid_19/" target="_blank" rel="noopener noreferrer">Who is at higher risk<span class="visually-hidden"> (opens in a new tab)</span></a>
-                </p>
-                <h3 class="info-subhead">Protect yourself</h3>
-                <p>
-                    Stay up to date on COVID-19 vaccines, wash your hands, avoid close contact with people who are sick, and stay home when you have symptoms.
-                    <br>
-                    <a href="https://coronavirus.health.ny.gov/prevention-symptoms" target="_blank" rel="noopener noreferrer">Prevention and symptoms<span class="visually-hidden"> (opens in a new tab)</span></a>
-                </p>
-                <h3 class="info-subhead">Testing and treatment</h3>
-                <p>
-                    A viral test (PCR or antigen) looks for a current infection. If you have symptoms, test right away.
-                    People at higher risk should contact a healthcare provider promptly. Antivirals are not a substitute for vaccination.
-                    <br>
-                    <a href="https://coronavirus.health.ny.gov/covid-19-testing" target="_blank" rel="noopener noreferrer">Testing<span class="visually-hidden"> (opens in a new tab)</span></a>
-                    <span aria-hidden="true"> · </span>
-                    <a href="https://coronavirus.health.ny.gov/covid-19-treatments" target="_blank" rel="noopener noreferrer">Treatment<span class="visually-hidden"> (opens in a new tab)</span></a>
-                </p>
-                <h3 class="info-subhead">Vaccines</h3>
+                <p>If you are sick, stay home and away from others, cover coughs and sneezes, and clean surfaces you touch often. Call a health care provider. People at higher risk can ask about treatment, which needs to be started early.</p>
                 <p class="mb-0">
-                    Staying up to date lowers the risk of severe illness, hospitalization, and death.
-                    Vaccines are available at pharmacies, doctor’s offices, local health departments, and clinics.
-                    <br>
-                    <a href="https://coronavirus.health.ny.gov/covid-19-vaccine-0" target="_blank" rel="noopener noreferrer">COVID-19 vaccine<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    <a href="https://coronavirus.health.ny.gov/" target="_blank" rel="noopener noreferrer">More information from the New York State Department of Health<span class="visually-hidden"> (opens in a new tab)</span></a>
                 </p>
             </div>
-
-            <div class="callout callout-emergency mt-3" role="note">
-                <h3 class="callout-title">When to seek emergency help</h3>
-                <ul>
-                    <li>Trouble breathing</li>
-                    <li>Pain or pressure in the chest that does not go away</li>
-                    <li>Confusion or trouble waking up</li>
-                    <li>Bluish lips or face</li>
-                </ul>
-                <p class="mb-0">If someone has any of these signs, call 911.</p>
-            </div>
-
-            <p class="section-caption mt-3 mb-0">
-                More information:
-                <a href="https://www.health.ny.gov/diseases/communicable/covid_19/" target="_blank" rel="noopener noreferrer">COVID-19 fact sheet<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span aria-hidden="true"> · </span>
-                <a href="https://www.health.ny.gov/diseases/long_covid/" target="_blank" rel="noopener noreferrer">Long COVID<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span aria-hidden="true"> · </span>
-                <a href="https://coronavirus.health.ny.gov/information-providers" target="_blank" rel="noopener noreferrer">Information for providers<span class="visually-hidden"> (opens in a new tab)</span></a>
-            </p>
         </section>
 
         <section class="charts-section reveal mt-5" aria-labelledby="trends-heading">
@@ -202,6 +167,62 @@
                                 </tr>
                             </thead>
                             <tbody id="edTableBody"></tbody>
+                        </table>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="charts-section reveal mt-5" aria-labelledby="hosp-heading">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-3">
+                <h2 id="hosp-heading" class="section-title mb-0">Weekly Hospitalizations</h2>
+                <div class="season-toggle" role="group" aria-label="Select hospitalization time range">
+                    <button type="button" class="season-btn active" data-hosp-range="season" aria-pressed="true">
+                        Current season
+                    </button>
+                    <button type="button" class="season-btn" data-hosp-range="all" aria-pressed="false">
+                        All available data
+                    </button>
+                </div>
+            </div>
+            <h3 id="hospRangeCaption" class="range-heading mb-3">Showing current respiratory season.</h3>
+
+            <div class="panel chart-panel mb-4">
+                <h3 class="chart-title" id="hosp-covid-title">COVID-19</h3>
+                <p class="chart-caption" id="hosp-chart-caption">
+                    Number of hospitalizations for COVID-19.<br>
+                    Point to a week on the chart for the date and value, or open the data table below the chart.
+                </p>
+                <div class="chart-canvas-wrap" role="img" aria-labelledby="hosp-covid-title" aria-describedby="hosp-chart-caption hospChartSummary hospBrushLabel">
+                    <canvas id="hospChart-covid" aria-hidden="true" tabindex="-1"></canvas>
+                    <p id="hospEmpty-covid" class="chart-empty d-none">Hospitalization data coming soon.</p>
+                </div>
+                <div class="chart-brush d-none" id="hospBrush" data-brush="hosp">
+                    <p class="chart-brush-caption">
+                        <span class="visually-hidden">Selected weeks: </span>
+                        <span id="hospBrushLabel" data-brush-label>—</span>
+                    </p>
+                    <div class="chart-brush-control" role="group" aria-label="Filter hospitalizations chart by week">
+                        <div class="chart-brush-rail">
+                            <div class="chart-brush-selection" data-brush-selection></div>
+                            <div class="chart-brush-handle" data-brush-handle="start" role="slider" tabindex="0" aria-label="Start week" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"></div>
+                            <div class="chart-brush-handle" data-brush-handle="end" role="slider" tabindex="0" aria-label="End week" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"></div>
+                        </div>
+                    </div>
+                </div>
+                <p id="hospChartSummary" class="visually-hidden"></p>
+                <details class="data-table-disclosure d-none" id="hospTableWrap" data-table-for="hosp">
+                    <summary aria-label="Show or hide data table: Weekly Hospitalizations"><span class="dt-show">Show data table</span><span class="dt-hide">Hide data table</span></summary>
+                    <div class="data-table-scroll" tabindex="0" role="region" aria-labelledby="hospTableCaption">
+                        <table class="data-table">
+                            <caption id="hospTableCaption">Weekly Hospitalizations</caption>
+                            <thead id="hospTableHead">
+                                <tr>
+                                    <th scope="col">Date updated</th>
+                                    <th scope="col">COVID-19</th>
+                                </tr>
+                            </thead>
+                            <tbody id="hospTableBody"></tbody>
                         </table>
                     </div>
                 </details>
@@ -298,7 +319,7 @@
                 <span aria-hidden="true"> · </span>
                 <a href="https://www.orangecountygov.com/accessibility" target="_blank" rel="noopener noreferrer">Accessibility<span class="visually-hidden"> (opens in a new tab)</span></a>
                 <span aria-hidden="true"> · </span>
-                <a href="https://coronavirus.health.ny.gov/home" target="_blank" rel="noopener noreferrer">NYS COVID-19<span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a href="https://coronavirus.health.ny.gov/" target="_blank" rel="noopener noreferrer">More information from the New York State Department of Health<span class="visually-hidden"> (opens in a new tab)</span></a>
             </p>
         </div>
     </footer>

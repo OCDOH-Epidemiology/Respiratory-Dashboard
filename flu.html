@@ -33,7 +33,7 @@
     <meta http-equiv="expires" content="0">
     <meta http-equiv="pragma" content="no-cache">
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="A short flu summary for Orange County residents, with links to New York State guidance on symptoms, prevention, treatment, and vaccines." />
+    <meta name="description" content="Flu is often mild, but it can cause serious illness, even in healthy children and adults." />
     <meta name="theme-color" content="#004C7D" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#f3f5f8" media="(prefers-color-scheme: light)">
     <title>Flu | Orange County Department of Health</title>
@@ -43,6 +43,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="./style.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.lordicon.com/lordicon.js"></script>
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -71,83 +72,48 @@
 
     <main id="main-content" class="container covid-page mb-4" tabindex="-1">
         <div class="dashboard-header reveal">
-            <h1 class="page-title">Influenza (Flu)</h1>
+            <h1 id="page-title" class="page-title">Flu (Influenza)</h1>
+            <nav class="page-nav" aria-label="Pages">
+                <a href="./index.html" class="resource-link resource-home">
+                    <svg class="resource-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M4 19V9h4v10H4zm6 0V4h4v15h-4zm6 0v-7h4v7h-4z"/></svg>
+                    <span>Dashboard</span>
+                </a>
+                <div class="resource-row">
+                    <a href="./covid-19.html" class="resource-link resource-covid">
+                        <lord-icon src="https://cdn.lordicon.com/vzomtgvp.json" trigger="hover"
+                                   style="width: 28px; height: 28px;" aria-hidden="true"></lord-icon>
+                        <span>COVID-19</span>
+                    </a>
+                    <a href="./rsv.html" class="resource-link resource-rsv">
+                        <lord-icon src="https://cdn.lordicon.com/lhrqmkda.json" trigger="hover"
+                                   style="width: 28px; height: 28px;" aria-hidden="true"></lord-icon>
+                        <span>RSV</span>
+                    </a>
+                </div>
+            </nav>
             <p class="lead-copy">
-                Flu is a respiratory illness caused by influenza viruses. It spreads when a sick person coughs, sneezes, or is in close contact, and it can lead to serious complications.
-            </p>
-            <p class="source-note">
-                This page is a short summary. Full guidance is on the
-                <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">New York State flu page<span class="visually-hidden"> (opens in a new tab)</span></a>.
-                <br>
-                Orange County programs are on the
-                <a href="https://www.orangecountygov.com/2345/Influenza-Flu" target="_blank" rel="noopener noreferrer">county flu page<span class="visually-hidden"> (opens in a new tab)</span></a>.
+                Flu is often mild, but it can cause serious illness, even in healthy children and adults. Some people become severely ill and need hospital care. A flu vaccine every year is the best way to lower the chance of getting sick, being hospitalized, or dying from flu. The vaccine does not give you the flu.
             </p>
         </div>
 
-        <section class="info-section reveal" aria-labelledby="guidance-heading">
-            <h2 id="guidance-heading" class="visually-hidden">Flu guidance</h2>
+        <section class="info-section reveal" aria-labelledby="page-title">
             <div class="panel info-panel">
-                <h3 class="info-subhead">Symptoms</h3>
-                <p>Flu symptoms usually start suddenly, about 1 to 4 days after exposure. Some people, especially children, also have vomiting or diarrhea.</p>
+                <p>Symptoms usually start suddenly, about 1 to 4 days after exposure. Common symptoms include:</p>
                 <ul class="info-columns">
                     <li>Fever or chills</li>
                     <li>Cough</li>
                     <li>Sore throat</li>
-                    <li>Runny or stuffy nose</li>
-                    <li>Muscle or body aches</li>
+                    <li>Stuffy or runny nose</li>
+                    <li>Body aches</li>
                     <li>Headache</li>
                     <li>Tiredness</li>
+                    <li>Vomiting or diarrhea, more often in children</li>
                 </ul>
-                <p>
-                    <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">Symptoms and how flu spreads<span class="visually-hidden"> (opens in a new tab)</span></a>.
-                </p>
-                <h3 class="info-subhead">Higher risk</h3>
-                <p>
-                    Young children, older adults, pregnant people, and people with heart or lung disease, asthma, diabetes, or a weaker immune system are more likely to get very sick. Flu during pregnancy raises the risk of premature labor.
-                    <br>
-                    <a href="https://www.health.ny.gov/diseases/communicable/influenza/vaccination_recommended_persons.htm" target="_blank" rel="noopener noreferrer">Who should get a flu vaccine<span class="visually-hidden"> (opens in a new tab)</span></a>
-                </p>
-                <h3 class="info-subhead">Protect yourself</h3>
-                <p>
-                    Get a flu vaccine every year. Avoid close contact with people who are sick, cover coughs and sneezes, wash your hands, and stay home until you have been fever-free for at least 24 hours without fever-reducing medicine and you are getting better.
-                    <br>
-                    <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">Prevention<span class="visually-hidden"> (opens in a new tab)</span></a>
-                </p>
-                <h3 class="info-subhead">Testing and treatment</h3>
-                <p>
-                    Flu and COVID-19 can look alike, so testing may be needed. Antiviral drugs work best when started soon after symptoms begin. They are not a substitute for vaccination. Rest and fluids help, and over-the-counter medicine may ease symptoms.
-                    <br>
-                    <a href="https://www.health.ny.gov/diseases/communicable/respiratory_viruses/" target="_blank" rel="noopener noreferrer">Testing<span class="visually-hidden"> (opens in a new tab)</span></a>
-                    <span aria-hidden="true"> · </span>
-                    <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">Treatment<span class="visually-hidden"> (opens in a new tab)</span></a>
-                </p>
-                <h3 class="info-subhead">Vaccines</h3>
+                <p>You can spread flu from about one day before symptoms start until 5 to 7 days after you get sick. Stay home until your symptoms are improving and you have been fever-free for 24 hours without fever-reducing medicine. Cover coughs, clean surfaces, and call a health care provider. Antiviral medicine works best when it is started soon after symptoms begin.</p>
                 <p class="mb-0">
-                    Everyone 6 months and older should get a flu vaccine every year. The vaccine cannot cause the flu. It is offered as a shot or, for some people, a nasal spray, at doctor’s offices, clinics, and pharmacies. Most people should get it in September or October. Protection takes about two weeks.
-                    <br>
-                    <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">Flu vaccine<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">More information from the New York State Department of Health<span class="visually-hidden"> (opens in a new tab)</span></a>
                 </p>
             </div>
-
-            <div class="callout callout-emergency mt-3" role="note">
-                <h3 class="callout-title">When to call a health care provider</h3>
-                <ul>
-                    <li>Difficulty breathing or shortness of breath</li>
-                    <li>Pain or pressure in the chest or abdomen</li>
-                    <li>Sudden dizziness</li>
-                    <li>Confusion</li>
-                    <li>Severe or persistent vomiting</li>
-                    <li>Symptoms improve, then fever and a worse cough return</li>
-                </ul>
-                <p class="mb-0">If someone cannot breathe or will not wake up, call 911.</p>
-            </div>
-
-            <p class="section-caption mt-3 mb-0">
-                More information:
-                <a href="https://www.health.ny.gov/publications/7229/" target="_blank" rel="noopener noreferrer">Flu at home<span class="visually-hidden"> (opens in a new tab)</span></a>
-                <span aria-hidden="true"> · </span>
-                <a href="https://www.health.ny.gov/diseases/communicable/respiratory_viruses/" target="_blank" rel="noopener noreferrer">Respiratory viruses<span class="visually-hidden"> (opens in a new tab)</span></a>
-            </p>
         </section>
 
         <section class="charts-section reveal mt-5" aria-labelledby="trends-heading">
@@ -200,6 +166,62 @@
                                 </tr>
                             </thead>
                             <tbody id="edTableBody"></tbody>
+                        </table>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section class="charts-section reveal mt-5" aria-labelledby="hosp-heading">
+            <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 mb-3">
+                <h2 id="hosp-heading" class="section-title mb-0">Weekly Hospitalizations</h2>
+                <div class="season-toggle" role="group" aria-label="Select hospitalization time range">
+                    <button type="button" class="season-btn active" data-hosp-range="season" aria-pressed="true">
+                        Current season
+                    </button>
+                    <button type="button" class="season-btn" data-hosp-range="all" aria-pressed="false">
+                        All available data
+                    </button>
+                </div>
+            </div>
+            <h3 id="hospRangeCaption" class="range-heading mb-3">Showing current respiratory season.</h3>
+
+            <div class="panel chart-panel mb-4">
+                <h3 class="chart-title" id="hosp-flu-title">Influenza</h3>
+                <p class="chart-caption" id="hosp-chart-caption">
+                    Number of hospitalizations for influenza.<br>
+                    Point to a week on the chart for the date and value, or open the data table below the chart.
+                </p>
+                <div class="chart-canvas-wrap" role="img" aria-labelledby="hosp-flu-title" aria-describedby="hosp-chart-caption hospChartSummary hospBrushLabel">
+                    <canvas id="hospChart-flu" aria-hidden="true" tabindex="-1"></canvas>
+                    <p id="hospEmpty-flu" class="chart-empty d-none">Hospitalization data coming soon.</p>
+                </div>
+                <div class="chart-brush d-none" id="hospBrush" data-brush="hosp">
+                    <p class="chart-brush-caption">
+                        <span class="visually-hidden">Selected weeks: </span>
+                        <span id="hospBrushLabel" data-brush-label>—</span>
+                    </p>
+                    <div class="chart-brush-control" role="group" aria-label="Filter hospitalizations chart by week">
+                        <div class="chart-brush-rail">
+                            <div class="chart-brush-selection" data-brush-selection></div>
+                            <div class="chart-brush-handle" data-brush-handle="start" role="slider" tabindex="0" aria-label="Start week" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"></div>
+                            <div class="chart-brush-handle" data-brush-handle="end" role="slider" tabindex="0" aria-label="End week" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0"></div>
+                        </div>
+                    </div>
+                </div>
+                <p id="hospChartSummary" class="visually-hidden"></p>
+                <details class="data-table-disclosure d-none" id="hospTableWrap" data-table-for="hosp">
+                    <summary aria-label="Show or hide data table: Weekly Hospitalizations"><span class="dt-show">Show data table</span><span class="dt-hide">Hide data table</span></summary>
+                    <div class="data-table-scroll" tabindex="0" role="region" aria-labelledby="hospTableCaption">
+                        <table class="data-table">
+                            <caption id="hospTableCaption">Weekly Hospitalizations</caption>
+                            <thead id="hospTableHead">
+                                <tr>
+                                    <th scope="col">Date updated</th>
+                                    <th scope="col">Influenza</th>
+                                </tr>
+                            </thead>
+                            <tbody id="hospTableBody"></tbody>
                         </table>
                     </div>
                 </details>
@@ -296,7 +318,7 @@
                 <span aria-hidden="true"> · </span>
                 <a href="https://www.orangecountygov.com/accessibility" target="_blank" rel="noopener noreferrer">Accessibility<span class="visually-hidden"> (opens in a new tab)</span></a>
                 <span aria-hidden="true"> · </span>
-                <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">NYS flu<span class="visually-hidden"> (opens in a new tab)</span></a>
+                <a href="https://www.health.ny.gov/diseases/communicable/influenza/seasonal/" target="_blank" rel="noopener noreferrer">More information from the New York State Department of Health<span class="visually-hidden"> (opens in a new tab)</span></a>
             </p>
         </div>
     </footer>
