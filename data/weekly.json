@@ -21,7 +21,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 958
+      "edAcuteRespiratory": 958,
+      "weekStart": "2023-01-01"
     },
     {
       "weekEnding": "2023-01-14",
@@ -32,7 +33,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 747
+      "edAcuteRespiratory": 747,
+      "weekStart": "2023-01-08"
     },
     {
       "weekEnding": "2023-01-21",
@@ -43,7 +45,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 638
+      "edAcuteRespiratory": 638,
+      "weekStart": "2023-01-15"
     },
     {
       "weekEnding": "2023-01-28",
@@ -54,7 +57,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 618
+      "edAcuteRespiratory": 618,
+      "weekStart": "2023-01-22"
     },
     {
       "weekEnding": "2023-02-04",
@@ -65,7 +69,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 603
+      "edAcuteRespiratory": 603,
+      "weekStart": "2023-01-29"
     },
     {
       "weekEnding": "2023-02-11",
@@ -76,7 +81,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 624
+      "edAcuteRespiratory": 624,
+      "weekStart": "2023-02-05"
     },
     {
       "weekEnding": "2023-02-18",
@@ -87,7 +93,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 649
+      "edAcuteRespiratory": 649,
+      "weekStart": "2023-02-12"
     },
     {
       "weekEnding": "2023-02-25",
@@ -98,7 +105,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 645
+      "edAcuteRespiratory": 645,
+      "weekStart": "2023-02-19"
     },
     {
       "weekEnding": "2023-03-04",
@@ -109,7 +117,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 586
+      "edAcuteRespiratory": 586,
+      "weekStart": "2023-02-26"
     },
     {
       "weekEnding": "2023-03-11",
@@ -120,7 +129,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 547
+      "edAcuteRespiratory": 547,
+      "weekStart": "2023-03-05"
     },
     {
       "weekEnding": "2023-03-18",
@@ -131,7 +141,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 544
+      "edAcuteRespiratory": 544,
+      "weekStart": "2023-03-12"
     },
     {
       "weekEnding": "2023-03-25",
@@ -142,7 +153,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 553
+      "edAcuteRespiratory": 553,
+      "weekStart": "2023-03-19"
     },
     {
       "weekEnding": "2023-04-01",
@@ -153,7 +165,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 574
+      "edAcuteRespiratory": 574,
+      "weekStart": "2023-03-26"
     },
     {
       "weekEnding": "2023-04-08",
@@ -164,7 +177,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 510
+      "edAcuteRespiratory": 510,
+      "weekStart": "2023-04-02"
     },
     {
       "weekEnding": "2023-04-15",
@@ -175,7 +189,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 564
+      "edAcuteRespiratory": 564,
+      "weekStart": "2023-04-09"
     },
     {
       "weekEnding": "2023-04-22",
@@ -186,7 +201,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 501
+      "edAcuteRespiratory": 501,
+      "weekStart": "2023-04-16"
     },
     {
       "weekEnding": "2023-04-29",
@@ -197,7 +213,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 491
+      "edAcuteRespiratory": 491,
+      "weekStart": "2023-04-23"
     },
     {
       "weekEnding": "2023-05-06",
@@ -208,7 +225,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 605
+      "edAcuteRespiratory": 605,
+      "weekStart": "2023-04-30"
     },
     {
       "weekEnding": "2023-05-13",
@@ -219,7 +237,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 559
+      "edAcuteRespiratory": 559,
+      "weekStart": "2023-05-07"
     },
     {
       "weekEnding": "2023-05-20",
@@ -230,7 +249,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 548
+      "edAcuteRespiratory": 548,
+      "weekStart": "2023-05-14"
     },
     {
       "weekEnding": "2023-05-27",
@@ -241,7 +261,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 555
+      "edAcuteRespiratory": 555,
+      "weekStart": "2023-05-21"
     },
     {
       "weekEnding": "2023-06-03",
@@ -252,7 +273,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 536
+      "edAcuteRespiratory": 536,
+      "weekStart": "2023-05-28"
     },
     {
       "weekEnding": "2023-06-10",
@@ -263,7 +285,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 521
+      "edAcuteRespiratory": 521,
+      "weekStart": "2023-06-04"
     },
     {
       "weekEnding": "2023-06-17",
@@ -274,7 +297,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 539
+      "edAcuteRespiratory": 539,
+      "weekStart": "2023-06-11"
     },
     {
       "weekEnding": "2023-06-24",
@@ -285,7 +309,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 419
+      "edAcuteRespiratory": 419,
+      "weekStart": "2023-06-18"
     },
     {
       "weekEnding": "2023-07-01",
@@ -296,7 +321,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 405
+      "edAcuteRespiratory": 405,
+      "weekStart": "2023-06-25"
     },
     {
       "weekEnding": "2023-07-08",
@@ -307,7 +333,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 411
+      "edAcuteRespiratory": 411,
+      "weekStart": "2023-07-02"
     },
     {
       "weekEnding": "2023-07-15",
@@ -318,7 +345,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 418
+      "edAcuteRespiratory": 418,
+      "weekStart": "2023-07-09"
     },
     {
       "weekEnding": "2023-07-22",
@@ -329,7 +357,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 424
+      "edAcuteRespiratory": 424,
+      "weekStart": "2023-07-16"
     },
     {
       "weekEnding": "2023-07-29",
@@ -340,7 +369,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 459
+      "edAcuteRespiratory": 459,
+      "weekStart": "2023-07-23"
     },
     {
       "weekEnding": "2023-08-05",
@@ -351,7 +381,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 444
+      "edAcuteRespiratory": 444,
+      "weekStart": "2023-07-30"
     },
     {
       "weekEnding": "2023-08-12",
@@ -362,7 +393,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 492
+      "edAcuteRespiratory": 492,
+      "weekStart": "2023-08-06"
     },
     {
       "weekEnding": "2023-08-19",
@@ -373,7 +405,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 444
+      "edAcuteRespiratory": 444,
+      "weekStart": "2023-08-13"
     },
     {
       "weekEnding": "2023-08-26",
@@ -384,7 +417,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 480
+      "edAcuteRespiratory": 480,
+      "weekStart": "2023-08-20"
     },
     {
       "weekEnding": "2023-09-02",
@@ -395,7 +429,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 519
+      "edAcuteRespiratory": 519,
+      "weekStart": "2023-08-27"
     },
     {
       "weekEnding": "2023-09-09",
@@ -406,7 +441,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 485
+      "edAcuteRespiratory": 485,
+      "weekStart": "2023-09-03"
     },
     {
       "weekEnding": "2023-09-16",
@@ -417,7 +453,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 493
+      "edAcuteRespiratory": 493,
+      "weekStart": "2023-09-10"
     },
     {
       "weekEnding": "2023-09-23",
@@ -428,7 +465,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 543
+      "edAcuteRespiratory": 543,
+      "weekStart": "2023-09-17"
     },
     {
       "weekEnding": "2023-09-30",
@@ -439,7 +477,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 568
+      "edAcuteRespiratory": 568,
+      "weekStart": "2023-09-24"
     },
     {
       "weekEnding": "2023-10-07",
@@ -450,7 +489,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 597
+      "edAcuteRespiratory": 597,
+      "weekStart": "2023-10-01"
     },
     {
       "weekEnding": "2023-10-14",
@@ -461,7 +501,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 546
+      "edAcuteRespiratory": 546,
+      "weekStart": "2023-10-08"
     },
     {
       "weekEnding": "2023-10-21",
@@ -472,7 +513,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 576
+      "edAcuteRespiratory": 576,
+      "weekStart": "2023-10-15"
     },
     {
       "weekEnding": "2023-10-28",
@@ -483,7 +525,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 576
+      "edAcuteRespiratory": 576,
+      "weekStart": "2023-10-22"
     },
     {
       "weekEnding": "2023-11-04",
@@ -494,7 +537,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 585
+      "edAcuteRespiratory": 585,
+      "weekStart": "2023-10-29"
     },
     {
       "weekEnding": "2023-11-11",
@@ -505,7 +549,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 610
+      "edAcuteRespiratory": 610,
+      "weekStart": "2023-11-05"
     },
     {
       "weekEnding": "2023-11-18",
@@ -516,7 +561,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 633
+      "edAcuteRespiratory": 633,
+      "weekStart": "2023-11-12"
     },
     {
       "weekEnding": "2023-11-25",
@@ -527,7 +573,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 784
+      "edAcuteRespiratory": 784,
+      "weekStart": "2023-11-19"
     },
     {
       "weekEnding": "2023-12-02",
@@ -538,7 +585,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 804
+      "edAcuteRespiratory": 804,
+      "weekStart": "2023-11-26"
     },
     {
       "weekEnding": "2023-12-09",
@@ -549,7 +597,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 793
+      "edAcuteRespiratory": 793,
+      "weekStart": "2023-12-03"
     },
     {
       "weekEnding": "2023-12-16",
@@ -560,7 +609,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 851
+      "edAcuteRespiratory": 851,
+      "weekStart": "2023-12-10"
     },
     {
       "weekEnding": "2023-12-23",
@@ -571,7 +621,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 943
+      "edAcuteRespiratory": 943,
+      "weekStart": "2023-12-17"
     },
     {
       "weekEnding": "2023-12-30",
@@ -582,7 +633,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 1168
+      "edAcuteRespiratory": 1168,
+      "weekStart": "2023-12-24"
     },
     {
       "weekEnding": "2024-01-06",
@@ -593,7 +645,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 1008
+      "edAcuteRespiratory": 1008,
+      "weekStart": "2023-12-31"
     },
     {
       "weekEnding": "2024-01-13",
@@ -604,7 +657,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 867
+      "edAcuteRespiratory": 867,
+      "weekStart": "2024-01-07"
     },
     {
       "weekEnding": "2024-01-20",
@@ -615,7 +669,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 712
+      "edAcuteRespiratory": 712,
+      "weekStart": "2024-01-14"
     },
     {
       "weekEnding": "2024-01-27",
@@ -626,7 +681,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 647
+      "edAcuteRespiratory": 647,
+      "weekStart": "2024-01-21"
     },
     {
       "weekEnding": "2024-02-03",
@@ -637,7 +693,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 732
+      "edAcuteRespiratory": 732,
+      "weekStart": "2024-01-28"
     },
     {
       "weekEnding": "2024-02-10",
@@ -648,7 +705,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 629
+      "edAcuteRespiratory": 629,
+      "weekStart": "2024-02-04"
     },
     {
       "weekEnding": "2024-02-17",
@@ -659,7 +717,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 557
+      "edAcuteRespiratory": 557,
+      "weekStart": "2024-02-11"
     },
     {
       "weekEnding": "2024-02-24",
@@ -670,7 +729,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 644
+      "edAcuteRespiratory": 644,
+      "weekStart": "2024-02-18"
     },
     {
       "weekEnding": "2024-03-02",
@@ -681,7 +741,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 570
+      "edAcuteRespiratory": 570,
+      "weekStart": "2024-02-25"
     },
     {
       "weekEnding": "2024-03-09",
@@ -692,7 +753,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 582
+      "edAcuteRespiratory": 582,
+      "weekStart": "2024-03-03"
     },
     {
       "weekEnding": "2024-03-16",
@@ -703,7 +765,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 585
+      "edAcuteRespiratory": 585,
+      "weekStart": "2024-03-10"
     },
     {
       "weekEnding": "2024-03-23",
@@ -714,7 +777,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 555
+      "edAcuteRespiratory": 555,
+      "weekStart": "2024-03-17"
     },
     {
       "weekEnding": "2024-03-30",
@@ -725,7 +789,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 600
+      "edAcuteRespiratory": 600,
+      "weekStart": "2024-03-24"
     },
     {
       "weekEnding": "2024-04-06",
@@ -736,7 +801,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 585
+      "edAcuteRespiratory": 585,
+      "weekStart": "2024-03-31"
     },
     {
       "weekEnding": "2024-04-13",
@@ -747,7 +813,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 578
+      "edAcuteRespiratory": 578,
+      "weekStart": "2024-04-07"
     },
     {
       "weekEnding": "2024-04-20",
@@ -758,7 +825,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 484
+      "edAcuteRespiratory": 484,
+      "weekStart": "2024-04-14"
     },
     {
       "weekEnding": "2024-04-27",
@@ -769,7 +837,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 555
+      "edAcuteRespiratory": 555,
+      "weekStart": "2024-04-21"
     },
     {
       "weekEnding": "2024-05-04",
@@ -780,7 +849,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 565
+      "edAcuteRespiratory": 565,
+      "weekStart": "2024-04-28"
     },
     {
       "weekEnding": "2024-05-11",
@@ -791,7 +861,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 510
+      "edAcuteRespiratory": 510,
+      "weekStart": "2024-05-05"
     },
     {
       "weekEnding": "2024-05-18",
@@ -802,7 +873,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 563
+      "edAcuteRespiratory": 563,
+      "weekStart": "2024-05-12"
     },
     {
       "weekEnding": "2024-05-25",
@@ -813,7 +885,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 515
+      "edAcuteRespiratory": 515,
+      "weekStart": "2024-05-19"
     },
     {
       "weekEnding": "2024-06-01",
@@ -824,7 +897,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 477
+      "edAcuteRespiratory": 477,
+      "weekStart": "2024-05-26"
     },
     {
       "weekEnding": "2024-06-08",
@@ -835,7 +909,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 479
+      "edAcuteRespiratory": 479,
+      "weekStart": "2024-06-02"
     },
     {
       "weekEnding": "2024-06-15",
@@ -846,7 +921,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 469
+      "edAcuteRespiratory": 469,
+      "weekStart": "2024-06-09"
     },
     {
       "weekEnding": "2024-06-22",
@@ -857,7 +933,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 466
+      "edAcuteRespiratory": 466,
+      "weekStart": "2024-06-16"
     },
     {
       "weekEnding": "2024-06-29",
@@ -868,7 +945,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 469
+      "edAcuteRespiratory": 469,
+      "weekStart": "2024-06-23"
     },
     {
       "weekEnding": "2024-07-06",
@@ -879,7 +957,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 494
+      "edAcuteRespiratory": 494,
+      "weekStart": "2024-06-30"
     },
     {
       "weekEnding": "2024-07-13",
@@ -890,7 +969,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 506
+      "edAcuteRespiratory": 506,
+      "weekStart": "2024-07-07"
     },
     {
       "weekEnding": "2024-07-20",
@@ -901,7 +981,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 458
+      "edAcuteRespiratory": 458,
+      "weekStart": "2024-07-14"
     },
     {
       "weekEnding": "2024-07-27",
@@ -912,7 +993,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 458
+      "edAcuteRespiratory": 458,
+      "weekStart": "2024-07-21"
     },
     {
       "weekEnding": "2024-08-03",
@@ -923,7 +1005,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 468
+      "edAcuteRespiratory": 468,
+      "weekStart": "2024-07-28"
     },
     {
       "weekEnding": "2024-08-10",
@@ -934,7 +1017,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 475
+      "edAcuteRespiratory": 475,
+      "weekStart": "2024-08-04"
     },
     {
       "weekEnding": "2024-08-17",
@@ -945,7 +1029,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 491
+      "edAcuteRespiratory": 491,
+      "weekStart": "2024-08-11"
     },
     {
       "weekEnding": "2024-08-24",
@@ -956,7 +1041,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 471
+      "edAcuteRespiratory": 471,
+      "weekStart": "2024-08-18"
     },
     {
       "weekEnding": "2024-08-31",
@@ -967,7 +1053,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 461
+      "edAcuteRespiratory": 461,
+      "weekStart": "2024-08-25"
     },
     {
       "weekEnding": "2024-09-07",
@@ -978,7 +1065,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 490
+      "edAcuteRespiratory": 490,
+      "weekStart": "2024-09-01"
     },
     {
       "weekEnding": "2024-09-14",
@@ -989,7 +1077,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 496
+      "edAcuteRespiratory": 496,
+      "weekStart": "2024-09-08"
     },
     {
       "weekEnding": "2024-09-21",
@@ -1000,7 +1089,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 580
+      "edAcuteRespiratory": 580,
+      "weekStart": "2024-09-15"
     },
     {
       "weekEnding": "2024-09-28",
@@ -1011,7 +1101,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 564
+      "edAcuteRespiratory": 564,
+      "weekStart": "2024-09-22"
     },
     {
       "weekEnding": "2024-10-05",
@@ -1022,7 +1113,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 507
+      "edAcuteRespiratory": 507,
+      "weekStart": "2024-09-29"
     },
     {
       "weekEnding": "2024-10-12",
@@ -1033,7 +1125,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 549
+      "edAcuteRespiratory": 549,
+      "weekStart": "2024-10-06"
     },
     {
       "weekEnding": "2024-10-19",
@@ -1044,7 +1137,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 528
+      "edAcuteRespiratory": 528,
+      "weekStart": "2024-10-13"
     },
     {
       "weekEnding": "2024-10-26",
@@ -1055,7 +1149,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 640
+      "edAcuteRespiratory": 640,
+      "weekStart": "2024-10-20"
     },
     {
       "weekEnding": "2024-11-02",
@@ -1066,7 +1161,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 564
+      "edAcuteRespiratory": 564,
+      "weekStart": "2024-10-27"
     },
     {
       "weekEnding": "2024-11-09",
@@ -1077,7 +1173,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 573
+      "edAcuteRespiratory": 573,
+      "weekStart": "2024-11-03"
     },
     {
       "weekEnding": "2024-11-16",
@@ -1088,7 +1185,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 578
+      "edAcuteRespiratory": 578,
+      "weekStart": "2024-11-10"
     },
     {
       "weekEnding": "2024-11-23",
@@ -1099,7 +1197,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 593
+      "edAcuteRespiratory": 593,
+      "weekStart": "2024-11-17"
     },
     {
       "weekEnding": "2024-11-30",
@@ -1110,7 +1209,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 629
+      "edAcuteRespiratory": 629,
+      "weekStart": "2024-11-24"
     },
     {
       "weekEnding": "2024-12-07",
@@ -1121,7 +1221,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 657
+      "edAcuteRespiratory": 657,
+      "weekStart": "2024-12-01"
     },
     {
       "weekEnding": "2024-12-14",
@@ -1132,7 +1233,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 624
+      "edAcuteRespiratory": 624,
+      "weekStart": "2024-12-08"
     },
     {
       "weekEnding": "2024-12-21",
@@ -1143,7 +1245,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 733
+      "edAcuteRespiratory": 733,
+      "weekStart": "2024-12-15"
     },
     {
       "weekEnding": "2024-12-28",
@@ -1154,7 +1257,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 891
+      "edAcuteRespiratory": 891,
+      "weekStart": "2024-12-22"
     },
     {
       "weekEnding": "2025-01-04",
@@ -1165,7 +1269,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 1039
+      "edAcuteRespiratory": 1039,
+      "weekStart": "2024-12-29"
     },
     {
       "weekEnding": "2025-01-11",
@@ -1176,7 +1281,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 837
+      "edAcuteRespiratory": 837,
+      "weekStart": "2025-01-05"
     },
     {
       "weekEnding": "2025-01-18",
@@ -1187,7 +1293,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 1001
+      "edAcuteRespiratory": 1001,
+      "weekStart": "2025-01-12"
     },
     {
       "weekEnding": "2025-01-25",
@@ -1198,7 +1305,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 997
+      "edAcuteRespiratory": 997,
+      "weekStart": "2025-01-19"
     },
     {
       "weekEnding": "2025-02-01",
@@ -1209,7 +1317,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 953
+      "edAcuteRespiratory": 953,
+      "weekStart": "2025-01-26"
     },
     {
       "weekEnding": "2025-02-08",
@@ -1220,7 +1329,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 844
+      "edAcuteRespiratory": 844,
+      "weekStart": "2025-02-02"
     },
     {
       "weekEnding": "2025-02-15",
@@ -1231,7 +1341,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 698
+      "edAcuteRespiratory": 698,
+      "weekStart": "2025-02-09"
     },
     {
       "weekEnding": "2025-02-22",
@@ -1242,7 +1353,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 666
+      "edAcuteRespiratory": 666,
+      "weekStart": "2025-02-16"
     },
     {
       "weekEnding": "2025-03-01",
@@ -1253,7 +1365,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 620
+      "edAcuteRespiratory": 620,
+      "weekStart": "2025-02-23"
     },
     {
       "weekEnding": "2025-03-08",
@@ -1264,7 +1377,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 651
+      "edAcuteRespiratory": 651,
+      "weekStart": "2025-03-02"
     },
     {
       "weekEnding": "2025-03-15",
@@ -1275,7 +1389,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 672
+      "edAcuteRespiratory": 672,
+      "weekStart": "2025-03-09"
     },
     {
       "weekEnding": "2025-03-22",
@@ -1286,7 +1401,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 688
+      "edAcuteRespiratory": 688,
+      "weekStart": "2025-03-16"
     },
     {
       "weekEnding": "2025-03-29",
@@ -1297,7 +1413,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 598
+      "edAcuteRespiratory": 598,
+      "weekStart": "2025-03-23"
     },
     {
       "weekEnding": "2025-04-05",
@@ -1308,7 +1425,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 565
+      "edAcuteRespiratory": 565,
+      "weekStart": "2025-03-30"
     },
     {
       "weekEnding": "2025-04-12",
@@ -1319,7 +1437,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 528
+      "edAcuteRespiratory": 528,
+      "weekStart": "2025-04-06"
     },
     {
       "weekEnding": "2025-04-19",
@@ -1330,7 +1449,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 576
+      "edAcuteRespiratory": 576,
+      "weekStart": "2025-04-13"
     },
     {
       "weekEnding": "2025-04-26",
@@ -1341,7 +1461,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 541
+      "edAcuteRespiratory": 541,
+      "weekStart": "2025-04-20"
     },
     {
       "weekEnding": "2025-05-03",
@@ -1352,7 +1473,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 503
+      "edAcuteRespiratory": 503,
+      "weekStart": "2025-04-27"
     },
     {
       "weekEnding": "2025-05-10",
@@ -1363,7 +1485,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 453
+      "edAcuteRespiratory": 453,
+      "weekStart": "2025-05-04"
     },
     {
       "weekEnding": "2025-05-17",
@@ -1374,7 +1497,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 496
+      "edAcuteRespiratory": 496,
+      "weekStart": "2025-05-11"
     },
     {
       "weekEnding": "2025-05-24",
@@ -1385,7 +1509,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 514
+      "edAcuteRespiratory": 514,
+      "weekStart": "2025-05-18"
     },
     {
       "weekEnding": "2025-05-31",
@@ -1396,7 +1521,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 511
+      "edAcuteRespiratory": 511,
+      "weekStart": "2025-05-25"
     },
     {
       "weekEnding": "2025-06-07",
@@ -1407,7 +1533,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 498
+      "edAcuteRespiratory": 498,
+      "weekStart": "2025-06-01"
     },
     {
       "weekEnding": "2025-06-14",
@@ -1418,7 +1545,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 471
+      "edAcuteRespiratory": 471,
+      "weekStart": "2025-06-08"
     },
     {
       "weekEnding": "2025-06-21",
@@ -1429,7 +1557,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 459
+      "edAcuteRespiratory": 459,
+      "weekStart": "2025-06-15"
     },
     {
       "weekEnding": "2025-06-28",
@@ -1440,7 +1569,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 455
+      "edAcuteRespiratory": 455,
+      "weekStart": "2025-06-22"
     },
     {
       "weekEnding": "2025-07-05",
@@ -1451,7 +1581,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 467
+      "edAcuteRespiratory": 467,
+      "weekStart": "2025-06-29"
     },
     {
       "weekEnding": "2025-07-12",
@@ -1462,7 +1593,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 470
+      "edAcuteRespiratory": 470,
+      "weekStart": "2025-07-06"
     },
     {
       "weekEnding": "2025-07-19",
@@ -1473,7 +1605,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 462
+      "edAcuteRespiratory": 462,
+      "weekStart": "2025-07-13"
     },
     {
       "weekEnding": "2025-07-26",
@@ -1484,7 +1617,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 429
+      "edAcuteRespiratory": 429,
+      "weekStart": "2025-07-20"
     },
     {
       "weekEnding": "2025-08-02",
@@ -1495,7 +1629,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 445
+      "edAcuteRespiratory": 445,
+      "weekStart": "2025-07-27"
     },
     {
       "weekEnding": "2025-08-09",
@@ -1506,7 +1641,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 450
+      "edAcuteRespiratory": 450,
+      "weekStart": "2025-08-03"
     },
     {
       "weekEnding": "2025-08-16",
@@ -1517,7 +1653,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 461
+      "edAcuteRespiratory": 461,
+      "weekStart": "2025-08-10"
     },
     {
       "weekEnding": "2025-08-23",
@@ -1528,7 +1665,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 397
+      "edAcuteRespiratory": 397,
+      "weekStart": "2025-08-17"
     },
     {
       "weekEnding": "2025-08-30",
@@ -1539,7 +1677,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 427
+      "edAcuteRespiratory": 427,
+      "weekStart": "2025-08-24"
     },
     {
       "weekEnding": "2025-09-06",
@@ -1550,7 +1689,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 422
+      "edAcuteRespiratory": 422,
+      "weekStart": "2025-08-31"
     },
     {
       "weekEnding": "2025-09-13",
@@ -1561,7 +1701,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 439
+      "edAcuteRespiratory": 439,
+      "weekStart": "2025-09-07"
     },
     {
       "weekEnding": "2025-09-20",
@@ -1572,7 +1713,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 542
+      "edAcuteRespiratory": 542,
+      "weekStart": "2025-09-14"
     },
     {
       "weekEnding": "2025-09-27",
@@ -1583,7 +1725,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 521
+      "edAcuteRespiratory": 521,
+      "weekStart": "2025-09-21"
     },
     {
       "weekEnding": "2025-10-04",
@@ -1594,7 +1737,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 454
+      "edAcuteRespiratory": 454,
+      "weekStart": "2025-09-28"
     },
     {
       "weekEnding": "2025-10-11",
@@ -1605,7 +1749,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 512
+      "edAcuteRespiratory": 512,
+      "weekStart": "2025-10-05"
     },
     {
       "weekEnding": "2025-10-18",
@@ -1616,7 +1761,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 440
+      "edAcuteRespiratory": 440,
+      "weekStart": "2025-10-12"
     },
     {
       "weekEnding": "2025-10-25",
@@ -1627,7 +1773,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 477
+      "edAcuteRespiratory": 477,
+      "weekStart": "2025-10-19"
     },
     {
       "weekEnding": "2025-11-01",
@@ -1638,7 +1785,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 494
+      "edAcuteRespiratory": 494,
+      "weekStart": "2025-10-26"
     },
     {
       "weekEnding": "2025-11-08",
@@ -1649,7 +1797,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 527
+      "edAcuteRespiratory": 527,
+      "weekStart": "2025-11-02"
     },
     {
       "weekEnding": "2025-11-15",
@@ -1660,7 +1809,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 510
+      "edAcuteRespiratory": 510,
+      "weekStart": "2025-11-09"
     },
     {
       "weekEnding": "2025-11-22",
@@ -1671,7 +1821,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 577
+      "edAcuteRespiratory": 577,
+      "weekStart": "2025-11-16"
     },
     {
       "weekEnding": "2025-11-29",
@@ -1682,7 +1833,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 672
+      "edAcuteRespiratory": 672,
+      "weekStart": "2025-11-23"
     },
     {
       "weekEnding": "2025-12-06",
@@ -1693,7 +1845,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 704
+      "edAcuteRespiratory": 704,
+      "weekStart": "2025-11-30"
     },
     {
       "weekEnding": "2025-12-13",
@@ -1704,7 +1857,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 775
+      "edAcuteRespiratory": 775,
+      "weekStart": "2025-12-07"
     },
     {
       "weekEnding": "2025-12-20",
@@ -1715,7 +1869,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 896
+      "edAcuteRespiratory": 896,
+      "weekStart": "2025-12-14"
     },
     {
       "weekEnding": "2025-12-27",
@@ -1726,7 +1881,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 1089
+      "edAcuteRespiratory": 1089,
+      "weekStart": "2025-12-21"
     },
     {
       "weekEnding": "2026-01-03",
@@ -1737,7 +1893,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 1021
+      "edAcuteRespiratory": 1021,
+      "weekStart": "2025-12-28"
     },
     {
       "weekEnding": "2026-01-10",
@@ -1748,7 +1905,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 722
+      "edAcuteRespiratory": 722,
+      "weekStart": "2026-01-04"
     },
     {
       "weekEnding": "2026-01-17",
@@ -1759,7 +1917,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 619
+      "edAcuteRespiratory": 619,
+      "weekStart": "2026-01-11"
     },
     {
       "weekEnding": "2026-01-24",
@@ -1770,7 +1929,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 567
+      "edAcuteRespiratory": 567,
+      "weekStart": "2026-01-18"
     },
     {
       "weekEnding": "2026-01-31",
@@ -1781,7 +1941,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 445
+      "edAcuteRespiratory": 445,
+      "weekStart": "2026-01-25"
     },
     {
       "weekEnding": "2026-02-07",
@@ -1792,7 +1953,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 508
+      "edAcuteRespiratory": 508,
+      "weekStart": "2026-02-01"
     },
     {
       "weekEnding": "2026-02-14",
@@ -1803,7 +1965,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 572
+      "edAcuteRespiratory": 572,
+      "weekStart": "2026-02-08"
     },
     {
       "weekEnding": "2026-02-21",
@@ -1814,7 +1977,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 580
+      "edAcuteRespiratory": 580,
+      "weekStart": "2026-02-15"
     },
     {
       "weekEnding": "2026-02-28",
@@ -1825,7 +1989,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 584
+      "edAcuteRespiratory": 584,
+      "weekStart": "2026-02-22"
     },
     {
       "weekEnding": "2026-03-07",
@@ -1836,7 +2001,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 521
+      "edAcuteRespiratory": 521,
+      "weekStart": "2026-03-01"
     },
     {
       "weekEnding": "2026-03-14",
@@ -1847,7 +2013,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 530
+      "edAcuteRespiratory": 530,
+      "weekStart": "2026-03-08"
     },
     {
       "weekEnding": "2026-03-21",
@@ -1858,7 +2025,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 529
+      "edAcuteRespiratory": 529,
+      "weekStart": "2026-03-15"
     },
     {
       "weekEnding": "2026-03-28",
@@ -1869,7 +2037,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 620
+      "edAcuteRespiratory": 620,
+      "weekStart": "2026-03-22"
     },
     {
       "weekEnding": "2026-04-04",
@@ -1880,7 +2049,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 519
+      "edAcuteRespiratory": 519,
+      "weekStart": "2026-03-29"
     },
     {
       "weekEnding": "2026-04-11",
@@ -1891,7 +2061,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 501
+      "edAcuteRespiratory": 501,
+      "weekStart": "2026-04-05"
     },
     {
       "weekEnding": "2026-04-18",
@@ -1902,7 +2073,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 533
+      "edAcuteRespiratory": 533,
+      "weekStart": "2026-04-12"
     },
     {
       "weekEnding": "2026-04-25",
@@ -1913,7 +2085,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 442
+      "edAcuteRespiratory": 442,
+      "weekStart": "2026-04-19"
     },
     {
       "weekEnding": "2026-05-02",
@@ -1924,7 +2097,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 454
+      "edAcuteRespiratory": 454,
+      "weekStart": "2026-04-26"
     },
     {
       "weekEnding": "2026-05-09",
@@ -1935,7 +2109,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 533
+      "edAcuteRespiratory": 533,
+      "weekStart": "2026-05-03"
     },
     {
       "weekEnding": "2026-05-16",
@@ -1946,7 +2121,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 546
+      "edAcuteRespiratory": 546,
+      "weekStart": "2026-05-10"
     },
     {
       "weekEnding": "2026-05-23",
@@ -1957,18 +2133,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 475
-    },
-    {
-      "weekEnding": "2026-05-29",
-      "edCovid": null,
-      "edFlu": null,
-      "edRsv": null,
-      "schoolAbsenteeism": null,
-      "hospitalizations": null,
-      "vaxCovid": null,
-      "vaxFlu": null,
-      "edAcuteRespiratory": 497
+      "edAcuteRespiratory": 475,
+      "weekStart": "2026-05-17"
     },
     {
       "weekEnding": "2026-05-30",
@@ -1979,7 +2145,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 497
+      "edAcuteRespiratory": 497,
+      "weekStart": "2026-05-24"
     },
     {
       "weekEnding": "2026-06-06",
@@ -1990,7 +2157,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 473
+      "edAcuteRespiratory": 473,
+      "weekStart": "2026-05-31"
     },
     {
       "weekEnding": "2026-06-13",
@@ -2001,7 +2169,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 490
+      "edAcuteRespiratory": 490,
+      "weekStart": "2026-06-07"
     },
     {
       "weekEnding": "2026-06-20",
@@ -2012,7 +2181,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 431
+      "edAcuteRespiratory": 431,
+      "weekStart": "2026-06-14"
     },
     {
       "weekEnding": "2026-06-27",
@@ -2023,7 +2193,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 467
+      "edAcuteRespiratory": 467,
+      "weekStart": "2026-06-21"
     },
     {
       "weekEnding": "2026-07-04",
@@ -2034,7 +2205,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 415
+      "edAcuteRespiratory": 415,
+      "weekStart": "2026-06-28"
     },
     {
       "weekEnding": "2026-07-11",
@@ -2045,7 +2217,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 478
+      "edAcuteRespiratory": 478,
+      "weekStart": "2026-07-05"
     },
     {
       "weekEnding": "2026-07-18",
@@ -2056,7 +2229,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 447
+      "edAcuteRespiratory": 447,
+      "weekStart": "2026-07-12"
     },
     {
       "weekEnding": "2026-07-25",
@@ -2067,7 +2241,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 395
+      "edAcuteRespiratory": 395,
+      "weekStart": "2026-07-19"
     },
     {
       "weekEnding": "2026-08-01",
@@ -2078,7 +2253,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 419
+      "edAcuteRespiratory": 419,
+      "weekStart": "2026-07-26"
     },
     {
       "weekEnding": "2026-08-08",
@@ -2089,7 +2265,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 459
+      "edAcuteRespiratory": 459,
+      "weekStart": "2026-08-02"
     },
     {
       "weekEnding": "2026-08-15",
@@ -2100,7 +2277,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 411
+      "edAcuteRespiratory": 411,
+      "weekStart": "2026-08-09"
     },
     {
       "weekEnding": "2026-08-22",
@@ -2111,7 +2289,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 403
+      "edAcuteRespiratory": 403,
+      "weekStart": "2026-08-16"
     },
     {
       "weekEnding": "2026-08-29",
@@ -2122,7 +2301,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 413
+      "edAcuteRespiratory": 413,
+      "weekStart": "2026-08-23"
     },
     {
       "weekEnding": "2026-09-05",
@@ -2133,7 +2313,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 398
+      "edAcuteRespiratory": 398,
+      "weekStart": "2026-08-30"
     },
     {
       "weekEnding": "2026-09-12",
@@ -2144,7 +2325,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 458
+      "edAcuteRespiratory": 458,
+      "weekStart": "2026-09-06"
     },
     {
       "weekEnding": "2026-09-19",
@@ -2155,7 +2337,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 500
+      "edAcuteRespiratory": 500,
+      "weekStart": "2026-09-13"
     },
     {
       "weekEnding": "2026-09-26",
@@ -2166,7 +2349,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 448
+      "edAcuteRespiratory": 448,
+      "weekStart": "2026-09-20"
     },
     {
       "weekEnding": "2026-10-03",
@@ -2177,7 +2361,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 513
+      "edAcuteRespiratory": 513,
+      "weekStart": "2026-09-27"
     },
     {
       "weekEnding": "2026-10-10",
@@ -2188,7 +2373,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 466
+      "edAcuteRespiratory": 466,
+      "weekStart": "2026-10-04"
     },
     {
       "weekEnding": "2026-10-17",
@@ -2199,7 +2385,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 542
+      "edAcuteRespiratory": 542,
+      "weekStart": "2026-10-11"
     },
     {
       "weekEnding": "2026-10-24",
@@ -2210,7 +2397,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 515
+      "edAcuteRespiratory": 515,
+      "weekStart": "2026-10-18"
     },
     {
       "weekEnding": "2026-10-31",
@@ -2221,7 +2409,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 487
+      "edAcuteRespiratory": 487,
+      "weekStart": "2026-10-25"
     },
     {
       "weekEnding": "2026-11-07",
@@ -2232,7 +2421,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 554
+      "edAcuteRespiratory": 554,
+      "weekStart": "2026-11-01"
     },
     {
       "weekEnding": "2026-11-14",
@@ -2243,7 +2433,8 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 589
+      "edAcuteRespiratory": 589,
+      "weekStart": "2026-11-08"
     }
   ],
   "vaccinations": {
@@ -2293,42 +2484,54 @@
         "dateUpdated": "2026-10-07",
         "flu": 5,
         "rsv": 0,
-        "covid": 5
+        "covid": 5,
+        "weekEnding": "2026-10-10",
+        "weekStart": "2026-10-04"
       },
       {
         "week": 2,
         "dateUpdated": "2026-10-14",
         "flu": 1,
         "rsv": 0,
-        "covid": 5
+        "covid": 5,
+        "weekEnding": "2026-10-17",
+        "weekStart": "2026-10-11"
       },
       {
         "week": 3,
         "dateUpdated": "2026-10-21",
         "flu": 2,
         "rsv": 0,
-        "covid": 2
+        "covid": 2,
+        "weekEnding": "2026-10-24",
+        "weekStart": "2026-10-18"
       },
       {
         "week": 4,
         "dateUpdated": "2026-10-28",
         "flu": 8,
         "rsv": 0,
-        "covid": 4
+        "covid": 4,
+        "weekEnding": "2026-10-31",
+        "weekStart": "2026-10-25"
       },
       {
         "week": 5,
         "dateUpdated": "2026-11-04",
         "flu": 9,
         "rsv": 0,
-        "covid": 3
+        "covid": 3,
+        "weekEnding": "2026-11-07",
+        "weekStart": "2026-11-01"
       },
       {
         "week": 6,
         "dateUpdated": "2026-11-11",
         "flu": 7,
         "rsv": 0,
-        "covid": 5
+        "covid": 5,
+        "weekEnding": "2026-11-14",
+        "weekStart": "2026-11-08"
       }
     ],
     "past": [

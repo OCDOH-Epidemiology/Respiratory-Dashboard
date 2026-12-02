@@ -55,6 +55,7 @@ All dial, trend, and chart values come from [`data/weekly.json`](data/weekly.jso
   "weeks": [
     {
       "weekEnding": "YYYY-MM-DD",
+      "weekStart": "YYYY-MM-DD",
       "edCovid": 0.5,
       "edFlu": 1.2,
       "edRsv": 0.4,
@@ -66,7 +67,15 @@ All dial, trend, and chart values come from [`data/weekly.json`](data/weekly.jso
   ],
   "hospitalizations": {
     "current": [
-      { "week": 1, "dateUpdated": "YYYY-MM-DD", "flu": 5, "rsv": 0, "covid": 5 }
+      {
+        "week": 1,
+        "dateUpdated": "YYYY-MM-DD",
+        "weekEnding": "YYYY-MM-DD",
+        "weekStart": "YYYY-MM-DD",
+        "flu": 5,
+        "rsv": 0,
+        "covid": 5
+      }
     ],
     "past": [
       { "weekEnding": "YYYY-MM-DD", "flu": 3, "rsv": 0, "covid": 3 }
@@ -84,12 +93,37 @@ All dial, trend, and chart values come from [`data/weekly.json`](data/weekly.jso
 | `weeks[].edAcuteRespiratory` | Weekly acute respiratory ED visit count (nullable) |
 | `weeks[].schoolAbsenteeism` | % of students absent among open schools (nullable; summer/closure weeks may be blank) |
 | `weeks[].hospitalizations` | Unused. Charts use the top-level `hospitalizations` object |
-| `hospitalizations.current` | Current OC respiratory weeks: week number, date updated, and flu / RSV / COVID-19 counts |
+| `hospitalizations.current` | Current OC respiratory weeks: week number, date updated, week bounds, and flu / RSV / COVID-19 counts |
+| `hospitalizations.current[].weekEnding` | ISO date (Saturday) for the week the counts cover. See **Week date convention** below |
+| `hospitalizations.current[].weekStart` | ISO date (Sunday) for the start of the week |
 | `hospitalizations.past` | Prior-season hospital counts by week ending |
 | `weeks[].vaxCovid` / `vaxFlu` | Reserved for weekly series (unused; UI uses top-level `vaccinations`) |
 | `vaccinations` | NYS coverage snapshot from the ESSS `Vaccinations` sheet |
 
 Null series show an empty state (“Data coming soon”) instead of a broken chart.
+
+### Week date convention
+
+Reporting weeks run **Sunday through Saturday**. The dashboard is typically released on **Fridays**, but data lag varies by source:
+
+| Series | Data lag | Example for Fri Nov 20 release |
+|--------|----------|-------------------------------|
+| ED / Syndromic (`weeks`) | Previous week | Week ending Sat Nov 14 |
+| Hospitalizations (`hospitalizations.current`) | Current week | Week ending Sat Nov 14 (Nov 11 `dateUpdated` falls within Nov 8–14) |
+| Vaccinations (`vaccinations`) | Current week | As of the release date |
+
+For **`hospitalizations.current`** entries:
+- `dateUpdated` is a Wednesday that falls **inside** the data week (not the publish date)
+- `weekEnding` is the Saturday of that Sun–Sat week
+- `weekStart` is 6 days before `weekEnding` (the Sunday that starts the week)
+
+For **`weeks`** (ED/syndromic) entries:
+- `weekEnding` is the Saturday that ends the week
+- `weekStart` is the Sunday that starts the week (6 days before `weekEnding`)
+- These entries lag by one week: a Friday release includes data through the previous Saturday
+
+For **`hospitalizations.past`** entries:
+- `weekEnding` is the Saturday that ends the week (same convention as `current`)
 
 ## Updating ED visit data (ESSS)
 
