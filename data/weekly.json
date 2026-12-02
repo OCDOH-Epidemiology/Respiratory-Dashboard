@@ -2485,8 +2485,8 @@
         "flu": 5,
         "rsv": 0,
         "covid": 5,
-        "weekEnding": "2026-10-03",
-        "weekStart": "2026-09-27"
+        "weekEnding": "2026-10-10",
+        "weekStart": "2026-10-04"
       },
       {
         "week": 2,
@@ -2494,8 +2494,8 @@
         "flu": 1,
         "rsv": 0,
         "covid": 5,
-        "weekEnding": "2026-10-10",
-        "weekStart": "2026-10-04"
+        "weekEnding": "2026-10-17",
+        "weekStart": "2026-10-11"
       },
       {
         "week": 3,
@@ -2503,8 +2503,8 @@
         "flu": 2,
         "rsv": 0,
         "covid": 2,
-        "weekEnding": "2026-10-17",
-        "weekStart": "2026-10-11"
+        "weekEnding": "2026-10-24",
+        "weekStart": "2026-10-18"
       },
       {
         "week": 4,
@@ -2512,8 +2512,8 @@
         "flu": 8,
         "rsv": 0,
         "covid": 4,
-        "weekEnding": "2026-10-24",
-        "weekStart": "2026-10-18"
+        "weekEnding": "2026-10-31",
+        "weekStart": "2026-10-25"
       },
       {
         "week": 5,
@@ -2521,8 +2521,8 @@
         "flu": 9,
         "rsv": 0,
         "covid": 3,
-        "weekEnding": "2026-10-31",
-        "weekStart": "2026-10-25"
+        "weekEnding": "2026-11-07",
+        "weekStart": "2026-11-01"
       },
       {
         "week": 6,
@@ -2530,8 +2530,8 @@
         "flu": 7,
         "rsv": 0,
         "covid": 5,
-        "weekEnding": "2026-11-07",
-        "weekStart": "2026-11-01"
+        "weekEnding": "2026-11-14",
+        "weekStart": "2026-11-08"
       }
     ],
     "past": [

@@ -104,16 +104,26 @@ Null series show an empty state (“Data coming soon”) instead of a broken cha
 
 ### Week date convention
 
-Reporting weeks run **Sunday through Saturday**. Data published on a given Wednesday covers the **previous complete Sun–Sat week**. For example, the update published Wednesday December 2 covers the week November 22–28 (Sunday through Saturday), so `weekEnding` is `2026-11-28` and `weekStart` is `2026-11-22`.
+Reporting weeks run **Sunday through Saturday**. The dashboard is typically released on **Fridays**, but data lag varies by source:
 
-For `hospitalizations.current` entries:
-- `dateUpdated` is the Wednesday the data was published
-- `weekEnding` is the Saturday 4 days before `dateUpdated` (the last day of the reporting week)
-- `weekStart` is 6 days before `weekEnding` (the Sunday that starts the reporting week)
+| Series | Data lag | Example for Fri Nov 20 release |
+|--------|----------|-------------------------------|
+| ED / Syndromic (`weeks`) | Previous week | Week ending Sat Nov 14 |
+| Hospitalizations (`hospitalizations.current`) | Current week | Week ending Sat Nov 14 (Nov 11 `dateUpdated` falls within Nov 8–14) |
+| Vaccinations (`vaccinations`) | Current week | As of the release date |
 
-For `weeks` entries:
+For **`hospitalizations.current`** entries:
+- `dateUpdated` is a Wednesday that falls **inside** the data week (not the publish date)
+- `weekEnding` is the Saturday of that Sun–Sat week
+- `weekStart` is 6 days before `weekEnding` (the Sunday that starts the week)
+
+For **`weeks`** (ED/syndromic) entries:
 - `weekEnding` is the Saturday that ends the week
 - `weekStart` is the Sunday that starts the week (6 days before `weekEnding`)
+- These entries lag by one week: a Friday release includes data through the previous Saturday
+
+For **`hospitalizations.past`** entries:
+- `weekEnding` is the Saturday that ends the week (same convention as `current`)
 
 ## Updating ED visit data (ESSS)
 
