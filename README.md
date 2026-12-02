@@ -55,6 +55,7 @@ All dial, trend, and chart values come from [`data/weekly.json`](data/weekly.jso
   "weeks": [
     {
       "weekEnding": "YYYY-MM-DD",
+      "weekStart": "YYYY-MM-DD",
       "edCovid": 0.5,
       "edFlu": 1.2,
       "edRsv": 0.4,
@@ -66,7 +67,15 @@ All dial, trend, and chart values come from [`data/weekly.json`](data/weekly.jso
   ],
   "hospitalizations": {
     "current": [
-      { "week": 1, "dateUpdated": "YYYY-MM-DD", "flu": 5, "rsv": 0, "covid": 5 }
+      {
+        "week": 1,
+        "dateUpdated": "YYYY-MM-DD",
+        "weekEnding": "YYYY-MM-DD",
+        "weekStart": "YYYY-MM-DD",
+        "flu": 5,
+        "rsv": 0,
+        "covid": 5
+      }
     ],
     "past": [
       { "weekEnding": "YYYY-MM-DD", "flu": 3, "rsv": 0, "covid": 3 }
@@ -84,12 +93,27 @@ All dial, trend, and chart values come from [`data/weekly.json`](data/weekly.jso
 | `weeks[].edAcuteRespiratory` | Weekly acute respiratory ED visit count (nullable) |
 | `weeks[].schoolAbsenteeism` | % of students absent among open schools (nullable; summer/closure weeks may be blank) |
 | `weeks[].hospitalizations` | Unused. Charts use the top-level `hospitalizations` object |
-| `hospitalizations.current` | Current OC respiratory weeks: week number, date updated, and flu / RSV / COVID-19 counts |
+| `hospitalizations.current` | Current OC respiratory weeks: week number, date updated, week bounds, and flu / RSV / COVID-19 counts |
+| `hospitalizations.current[].weekEnding` | ISO date (Saturday) for the week the counts cover. See **Week date convention** below |
+| `hospitalizations.current[].weekStart` | ISO date (Sunday) for the start of the week |
 | `hospitalizations.past` | Prior-season hospital counts by week ending |
 | `weeks[].vaxCovid` / `vaxFlu` | Reserved for weekly series (unused; UI uses top-level `vaccinations`) |
 | `vaccinations` | NYS coverage snapshot from the ESSS `Vaccinations` sheet |
 
 Null series show an empty state (“Data coming soon”) instead of a broken chart.
+
+### Week date convention
+
+Reporting weeks run **Sunday through Saturday**. Data published on a given Wednesday covers the **previous complete Sun–Sat week**. For example, the update published Wednesday December 2 covers the week November 22–28 (Sunday through Saturday), so `weekEnding` is `2026-11-28` and `weekStart` is `2026-11-22`.
+
+For `hospitalizations.current` entries:
+- `dateUpdated` is the Wednesday the data was published
+- `weekEnding` is the Saturday 4 days before `dateUpdated` (the last day of the reporting week)
+- `weekStart` is 6 days before `weekEnding` (the Sunday that starts the reporting week)
+
+For `weeks` entries:
+- `weekEnding` is the Saturday that ends the week
+- `weekStart` is the Sunday that starts the week (6 days before `weekEnding`)
 
 ## Updating ED visit data (ESSS)
 
