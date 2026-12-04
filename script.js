@@ -10,11 +10,11 @@
 //   trend:  1 = Decreasing,  2 = Staying the Same,  3 = Increasing
 // These override values from data/weekly.json.
 // =============================================================================
-const LAST_UPDATED = "November 27, 2026";
+const LAST_UPDATED = "December 4, 2026";
 
 const ACTIVITY = {
   level: 2,
-  trend: 3,
+  trend: 2,
 };
 
 // Set to false to hide the School absenteeism section.

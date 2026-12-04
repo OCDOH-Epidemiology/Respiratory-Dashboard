@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-14",
-    "lastUpdatedDisplay": "November 14, 2026",
+    "lastUpdated": "2026-11-21",
+    "lastUpdatedDisplay": "November 21, 2026",
     "seasonStart": "2026-10-03",
     "seasonEnd": "2027-05-07",
     "seasonLabel": "2026\u201327",
@@ -2090,8 +2090,8 @@
     },
     {
       "weekEnding": "2026-05-02",
-      "edCovid": 0.27,
-      "edFlu": 0.74,
+      "edCovid": 0.26,
+      "edFlu": 0.71,
       "edRsv": 0.16,
       "schoolAbsenteeism": 5.78,
       "hospitalizations": null,
@@ -2102,8 +2102,8 @@
     },
     {
       "weekEnding": "2026-05-09",
-      "edCovid": 0.39,
-      "edFlu": 0.6,
+      "edCovid": 0.38,
+      "edFlu": 0.58,
       "edRsv": 0.18,
       "schoolAbsenteeism": 5.03,
       "hospitalizations": null,
@@ -2114,9 +2114,9 @@
     },
     {
       "weekEnding": "2026-05-16",
-      "edCovid": 0.21,
-      "edFlu": 0.8,
-      "edRsv": 0.13,
+      "edCovid": 0.2,
+      "edFlu": 0.77,
+      "edRsv": 0.12,
       "schoolAbsenteeism": 5.95,
       "hospitalizations": null,
       "vaxCovid": null,
@@ -2127,8 +2127,8 @@
     {
       "weekEnding": "2026-05-23",
       "edCovid": 0.15,
-      "edFlu": 0.59,
-      "edRsv": 0.13,
+      "edFlu": 0.56,
+      "edRsv": 0.12,
       "schoolAbsenteeism": 2.45,
       "hospitalizations": null,
       "vaxCovid": null,
@@ -2139,7 +2139,7 @@
     {
       "weekEnding": "2026-05-30",
       "edCovid": 0.05,
-      "edFlu": 0.58,
+      "edFlu": 0.56,
       "edRsv": 0.1,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
@@ -2151,7 +2151,7 @@
     {
       "weekEnding": "2026-06-06",
       "edCovid": 0.03,
-      "edFlu": 0.4,
+      "edFlu": 0.38,
       "edRsv": 0.08,
       "schoolAbsenteeism": 0.01,
       "hospitalizations": null,
@@ -2163,8 +2163,8 @@
     {
       "weekEnding": "2026-06-13",
       "edCovid": 0.02,
-      "edFlu": 0.4,
-      "edRsv": 0.15,
+      "edFlu": 0.38,
+      "edRsv": 0.14,
       "schoolAbsenteeism": 1.41,
       "hospitalizations": null,
       "vaxCovid": null,
@@ -2175,7 +2175,7 @@
     {
       "weekEnding": "2026-06-20",
       "edCovid": 0.15,
-      "edFlu": 0.31,
+      "edFlu": 0.3,
       "edRsv": 0.05,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
@@ -2186,8 +2186,8 @@
     },
     {
       "weekEnding": "2026-06-27",
-      "edCovid": 0.03,
-      "edFlu": 0.28,
+      "edCovid": 0.02,
+      "edFlu": 0.27,
       "edRsv": 0.0,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
@@ -2295,7 +2295,7 @@
     {
       "weekEnding": "2026-08-29",
       "edCovid": 0.26,
-      "edFlu": 0.34,
+      "edFlu": 0.33,
       "edRsv": 0.15,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
@@ -2397,7 +2397,7 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 515,
+      "edAcuteRespiratory": 516,
       "weekStart": "2026-10-18"
     },
     {
@@ -2409,71 +2409,111 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 487,
+      "edAcuteRespiratory": 488,
       "weekStart": "2026-10-25"
     },
     {
       "weekEnding": "2026-11-07",
-      "edCovid": 0.57,
-      "edFlu": 1.24,
-      "edRsv": 0.29,
+      "edCovid": 0.59,
+      "edFlu": 1.28,
+      "edRsv": 0.28,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 554,
+      "edAcuteRespiratory": 560,
       "weekStart": "2026-11-01"
     },
     {
       "weekEnding": "2026-11-14",
-      "edCovid": 0.0,
-      "edFlu": 2.11,
-      "edRsv": 0.2,
+      "edCovid": 0.6,
+      "edFlu": 2.1,
+      "edRsv": 0.24,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 589,
+      "edAcuteRespiratory": 600,
       "weekStart": "2026-11-08"
+    },
+    {
+      "weekEnding": "2026-11-21",
+      "edCovid": 0.73,
+      "edFlu": 3.28,
+      "edRsv": 0.28,
+      "schoolAbsenteeism": null,
+      "hospitalizations": null,
+      "vaxCovid": null,
+      "vaxFlu": null,
+      "edAcuteRespiratory": 705,
+      "weekStart": "2026-11-15"
     }
   ],
   "vaccinations": {
-    "asOf": "2026-11-25",
-    "asOfDisplay": "November 25, 2026",
+    "asOf": "2026-12-02",
+    "asOfDisplay": "December 2, 2026",
     "sourceUrl": "https://coronavirus.health.ny.gov/covid-19-and-influenza-vaccination-data",
     "demographicsUrl": "https://coronavirus.health.ny.gov/covid-19-and-influenza-vaccination-demographics",
     "nys": {
       "covid": {
-        "overallPercent": 6.2,
-        "doses": 703069,
+        "overallPercent": 6.3,
+        "doses": 721296,
         "byAge": {
-          "Ages 0\u201318": 1.3,
-          "Ages 19+": 7.5
+          "Ages 0\u201318": 1.4,
+          "Ages 19+": 7.7
         },
         "byGender": null
       },
       "flu": {
-        "overallPercent": 23.4,
-        "doses": 2671804,
+        "overallPercent": 24.1,
+        "doses": 2752905,
         "byAge": {
-          "Ages 0\u201318": 21.7,
-          "Ages 19+": 23.9
+          "Ages 0\u201318": 22.8,
+          "Ages 19+": 24.5
         },
         "byGender": null
       }
     },
     "orangeCounty": {
       "covid": {
-        "overallPercent": 3.4,
-        "doses": 14219,
-        "byAge": {},
-        "byGender": null
+        "overallPercent": 3.5,
+        "doses": 14587,
+        "byAge": {
+          "0-4": 0.3,
+          "5\u201311": 0.3,
+          "12\u201318": 0.7,
+          "19\u201325": 1.1,
+          "26\u201334": 1.5,
+          "35\u201344": 2.0,
+          "45\u201354": 2.2,
+          "55\u201364": 4.5,
+          "65\u201374": 11.0,
+          "75+": 15.3
+        },
+        "byGender": {
+          "Female": 3.8,
+          "Male": 3.2
+        }
       },
       "flu": {
-        "overallPercent": 15.0,
-        "doses": 62599,
-        "byAge": {},
-        "byGender": null
+        "overallPercent": 15.5,
+        "doses": 64799,
+        "byAge": {
+          "0-4": 15.0,
+          "5\u201311": 13.6,
+          "12\u201318": 12.8,
+          "19\u201325": 8.3,
+          "26\u201334": 8.4,
+          "35\u201344": 9.2,
+          "45\u201354": 12.2,
+          "55\u201364": 21.1,
+          "65\u201374": 28.0,
+          "75+": 35.9
+        },
+        "byGender": {
+          "Female": 17.3,
+          "Male": 13.7
+        }
       }
     }
   },
@@ -2532,6 +2572,33 @@
         "covid": 5,
         "weekEnding": "2026-11-14",
         "weekStart": "2026-11-08"
+      },
+      {
+        "week": 7,
+        "dateUpdated": "2026-11-18",
+        "flu": 15,
+        "rsv": 2,
+        "covid": 8,
+        "weekEnding": "2026-11-21",
+        "weekStart": "2026-11-15"
+      },
+      {
+        "week": 8,
+        "dateUpdated": "2026-11-25",
+        "flu": 34,
+        "rsv": 4,
+        "covid": 10,
+        "weekEnding": "2026-11-28",
+        "weekStart": "2026-11-22"
+      },
+      {
+        "week": 9,
+        "dateUpdated": "2026-12-02",
+        "flu": 20,
+        "rsv": 1,
+        "covid": 12,
+        "weekEnding": "2026-12-05",
+        "weekStart": "2026-11-29"
       }
     ],
     "past": [
