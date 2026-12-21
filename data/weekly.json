@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdated": "2026-11-28",
-    "lastUpdatedDisplay": "November 28, 2026",
+    "lastUpdated": "2026-12-12",
+    "lastUpdatedDisplay": "December 12, 2026",
     "seasonStart": "2026-10-03",
     "seasonEnd": "2027-05-07",
     "seasonLabel": "2026\u201327",
@@ -2421,7 +2421,7 @@
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 707,
+      "edAcuteRespiratory": 706,
       "weekStart": "2026-11-01"
     },
     {
@@ -2439,91 +2439,113 @@
     {
       "weekEnding": "2026-11-21",
       "edCovid": 0.96,
-      "edFlu": 3.97,
+      "edFlu": 3.96,
       "edRsv": 0.34,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 880,
+      "edAcuteRespiratory": 883,
       "weekStart": "2026-11-15"
     },
     {
       "weekEnding": "2026-11-28",
-      "edCovid": 1.2,
-      "edFlu": 4.08,
+      "edCovid": 1.12,
+      "edFlu": 4.07,
       "edRsv": 0.21,
       "schoolAbsenteeism": null,
       "hospitalizations": null,
       "vaxCovid": null,
       "vaxFlu": null,
-      "edAcuteRespiratory": 887
+      "edAcuteRespiratory": 891
+    },
+    {
+      "weekEnding": "2026-12-05",
+      "edCovid": 1.17,
+      "edFlu": 4.11,
+      "edRsv": 0.25,
+      "schoolAbsenteeism": null,
+      "hospitalizations": null,
+      "vaxCovid": null,
+      "vaxFlu": null,
+      "edAcuteRespiratory": 917
+    },
+    {
+      "weekEnding": "2026-12-12",
+      "edCovid": 0.29,
+      "edFlu": 1.6,
+      "edRsv": 0.38,
+      "schoolAbsenteeism": null,
+      "hospitalizations": null,
+      "vaxCovid": null,
+      "vaxFlu": null,
+      "edAcuteRespiratory": 996
     }
   ],
   "vaccinations": {
-    "asOf": "2026-12-09",
-    "asOfDisplay": "December 9, 2026",
+    "asOf": "2026-12-16",
+    "asOfDisplay": "December 16, 2026",
     "sourceUrl": "https://coronavirus.health.ny.gov/covid-19-and-influenza-vaccination-data",
     "demographicsUrl": "https://coronavirus.health.ny.gov/covid-19-and-influenza-vaccination-demographics",
     "nys": {
       "covid": {
-        "overallPercent": 6.5,
-        "doses": 745440,
+        "overallPercent": 6.7,
+        "doses": 767052,
         "byAge": {
           "Ages 0\u201318": 1.5,
-          "Ages 19+": 7.9
+          "Ages 19+": 8.1
         },
         "byGender": null
       },
       "flu": {
-        "overallPercent": 25.0,
-        "doses": 2858601,
+        "overallPercent": 26.0,
+        "doses": 2964322,
         "byAge": {
-          "Ages 0\u201318": 23.9,
-          "Ages 19+": 25.3
+          "Ages 0\u201318": 25.0,
+          "Ages 19+": 26.2
         },
         "byGender": null
       }
     },
     "orangeCounty": {
       "covid": {
-        "overallPercent": 3.6,
-        "doses": 15059,
+        "overallPercent": 3.7,
+        "doses": 15531,
         "byAge": {
           "0-4": 0.3,
-          "5\u201311": 0.3,
+          "5\u201311": 0.4,
           "12\u201318": 0.7,
           "19\u201325": 1.2,
-          "26\u201334": 1.6,
-          "35\u201344": 2.0,
-          "45\u201354": 2.3,
-          "55\u201364": 4.7,
-          "65\u201374": 11.3,
-          "75+": 15.8
+          "26\u201334": 1.7,
+          "35\u201344": 2.1,
+          "45\u201354": 2.4,
+          "55\u201364": 4.8,
+          "65\u201374": 11.7,
+          "75+": 16.2
         },
         "byGender": {
-          "Female": 3.9,
-          "Male": 3.3
+          "Female": 4.0,
+          "Male": 3.4
         }
       },
       "flu": {
-        "overallPercent": 16.2,
-        "doses": 67488,
+        "overallPercent": 16.8,
+        "doses": 69985,
         "byAge": {
-          "0-4": 16.3,
-          "5\u201311": 14.3,
-          "12\u201318": 13.6,
-          "19\u201325": 8.6,
-          "26\u201334": 8.7,
-          "35\u201344": 9.6,
-          "45\u201354": 12.7,
-          "55\u201364": 21.7,
-          "65\u201374": 29.0,
-          "75+": 36.8
+          "0-4": 17.4,
+          "5\u201311": 15.0,
+          "12\u201318": 14.2,
+          "19\u201325": 8.9,
+          "26\u201334": 9.2,
+          "35\u201344": 10.0,
+          "45\u201354": 13.2,
+          "55\u201364": 22.4,
+          "65\u201374": 29.8,
+          "75+": 37.6
         },
         "byGender": {
-          "Female": 18.0,
-          "Male": 14.3
+          "Female": 18.6,
+          "Male": 14.8
         }
       }
     }
@@ -2599,6 +2621,13 @@
         "flu": 37,
         "rsv": 1,
         "covid": 16
+      },
+      {
+        "week": 11,
+        "dateUpdated": "2026-12-16",
+        "flu": 53,
+        "rsv": 0,
+        "covid": 19
       }
     ],
     "past": [
